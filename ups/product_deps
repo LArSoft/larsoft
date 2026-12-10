@@ -249,16 +249,16 @@ incdir	-
 #
 ####################################
 product         version      qual   flags		<table_format=2>
-larana          v11_00_01    -
-lareventdisplay v11_00_01    -
-larexamples     v11_00_01    -
-larpandora      v11_00_01    -
-larrecodnn      v11_00_01    -
-larsimdnn       v11_00_01    -
-larsimrad       v11_00_01    -
+larana          v11_00_02    -
+lareventdisplay v11_00_02    -
+larexamples     v11_00_02    -
+larpandora      v11_01_00    -
+larrecodnn      v11_00_02    -
+larsimdnn       v11_00_02    -
+larsimrad       v11_01_00    -
 larsoft_data    v1_02_02     -
 larsoftobj      v11_00_01    -
-larwirecell     v11_01_00    -
+larwirecell     v11_01_01    -
 cetmodules      v3_27_04     -      only_for_build
 end_product_list
 ####################################
